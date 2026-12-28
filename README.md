@@ -1,5 +1,7 @@
 # Excuse-Generator-for-Late-Student
 
+[![CI](https://github.com/harshith1432/Excuse-Generator-for-Late-Student/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Excuse-Generator-for-Late-Student/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A high-performance modern web application designed to instantly generate believable excuses and professional letters. Built with a Flask backend, PostgreSQL database on Neon, and a responsive HTML5/CSS3/JS frontend featuring a glassmorphism design.
 
 ## Features
